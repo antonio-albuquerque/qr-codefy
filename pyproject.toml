@@ -1,0 +1,17 @@
+[project]
+name = "qr-codefy"
+version = "0.1.0"
+description = "A simple QR code generator CLI"
+requires-python = ">=3.10"
+dependencies = [
+    "qrcode[pil]>=7.4",
+    "click>=8.1",
+    "curl_cffi>=0.7",
+]
+
+[project.scripts]
+qr-codefy = "qr_codefy.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
